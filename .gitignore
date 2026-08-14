@@ -1,0 +1,38 @@
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.sln.docstates
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+
+# Unreal Engine generated folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Unreal Engine generated project files
+*.xcodeproj
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.VC.db
+*.VC.opendb
+
+# Compiled source
+*.pdb
+*.obj
+*.exe
+
+# Plugin intermediate/binaries (keep plugin Source)
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# OS files
+.DS_Store
+Thumbs.db
